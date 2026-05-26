@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GitHub Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>GitHub Developer Dashboard</h1>
+
+ 
+  <div class="search-box">
+    <input type="text" id="username" placeholder="Enter GitHub username">
+    <button onclick="getUser()">Search</button>
+  </div>
+
+  <div id="profile"></div>
+
+  
+  <div class="chart-box">
+    <canvas id="myChart"></canvas>
+  </div>
+
+  
+  <div id="repos"></div>
+<footer class="footer">
+    <p>© 2026 Karishma Kumari</p>
+    <p>GitHub Developer Dashboard</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+  
+  <script src="script.js"></script>
+    
+</body>
+</html>
